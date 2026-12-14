@@ -1,1 +1,1 @@
-# regaton8n.
+# regaton8n
